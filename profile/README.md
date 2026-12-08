@@ -37,25 +37,25 @@ Rivalyse relève les prix de vos concurrents jusqu'à 4 fois par jour et vous pr
 |---|---|
 | **Relevés** | Jusqu'à 4 fois par jour, sur tout site e-commerce public : boutiques, marketplaces, enseignes. |
 | **Alertes** | Par e-mail ; par notification, Slack, Teams ou Discord dès l'offre Pro. |
-| **Prix** | Un prix conseillé pour chaque produit dès Pro ; en Business+, le repricing automatique applique vos règles dans PrestaShop, WooCommerce ou Shopify. |
-| **Découverte** | En Business+, Rivalyse cherche vos produits chez les vendeurs qui livrent la France. |
+| **Prix** | Un prix conseillé pour chaque produit dès Pro ; dès Business+, le repricing automatique applique vos règles dans PrestaShop, ou dans Shopify par une connexion accompagnée. |
+| **Découverte** | Dès Business+, Rivalyse cherche vos produits chez les vendeurs qui livrent la France. |
 | **Suivi** | Historique de 6 mois à illimité ; CSV, Excel, Google Sheets, Power BI (Business+), rapport PDF mensuel. |
 | **Tarif** | À partir de **49 € HT par mois**, sans engagement. [Voir les offres](https://rivalyse.com/tarifs/) |
 
-<sub><i>Competitor prices up to 4 times a day on any public site, alerts, suggested prices and automatic repricing. From €49/month excl. VAT.</i></sub>
+<sub><i>Competitor prices up to 4 times a day on any public site, threshold alerts, suggested prices from Pro and automatic repricing from Business+. From €49/month excl. VAT.</i></sub>
 
 ## Pour les marques · <sub>For brands</sub>
 
 | Fonction · <sub>Feature</sub> | Détail · <sub>Details</sub> |
 |---|---|
 | **Relevés** | 1 ou 2 fois par jour selon l'offre, sur les sites de vos revendeurs. Vos produits sont retrouvés par leur EAN. |
-| **Alertes** | Un e-mail par jour ; notification, Slack, Teams ou Discord dès l'offre Réseau. |
+| **Alertes** | Au plus un e-mail par jour ; notification, Slack, Teams ou Discord dès l'offre Réseau. |
 | **Prix** | Votre prix conseillé face aux prix affichés : très en dessous, en dessous, respecté ou au-dessus. |
 | **Découverte** | Dès l'offre Réseau, recherche de vendeurs par EAN. |
-| **Suivi** | Onglet « Mes revendeurs » et fiche de chaque revendeur ; résumé hebdomadaire, rapport PDF mensuel par revendeur. |
+| **Suivi** | Onglet « Mes revendeurs » et fiche de chaque revendeur ; résumé hebdomadaire, rapport PDF mensuel avec une synthèse par revendeur. |
 | **Tarif** | À partir de **129 € HT par mois**. [Voir les offres](https://rivalyse.com/tarifs/marques/) |
 
-<sub><i>Your resellers' prices against your RRP, found by EAN, with daily alerts and monthly reports. From €129/month excl. VAT.</i></sub>
+<sub><i>Your resellers' prices against your RRP, found by EAN, with at most one alert email a day and a monthly PDF report. From €129/month excl. VAT.</i></sub>
 
 ## Intégrations · <sub>Integrations</sub>
 
@@ -65,7 +65,7 @@ Rivalyse relève les prix de vos concurrents jusqu'à 4 fois par jour et vous pr
     <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/integrations-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/integrations-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/integrations-light.svg">
-    <img src="assets/integrations-dark.svg" alt="Intégrations : PrestaShop, WooCommerce, Shopify, Slack, Microsoft Teams, Discord, Google Sheets, Power BI, Excel, Sage, EBP, Cegid, Zapier, Make, n8n, IFTTT, Power Automate, et le serveur MCP pour Claude, ChatGPT et Cursor." width="100%">
+    <img src="assets/integrations-dark.svg" alt="Intégrations : PrestaShop, WooCommerce, Shopify, Slack, Microsoft Teams, Discord, Google Sheets, Power BI, Sage, EBP, Cegid, Zapier, Make, n8n, IFTTT, Power Automate, et le serveur MCP pour Claude, ChatGPT et Cursor." width="100%">
   </picture></a>
 </p>
 
@@ -86,7 +86,7 @@ Compatible Claude, ChatGPT (mode développeur), Cursor et VS Code. Dès l'offre 
 
 Publié dans l'annuaire des connecteurs Claude et le registre MCP officiel (`com.rivalyse/rivalyse`). [Guide de connexion](https://rivalyse.com/integrations/mcp/)
 
-<sub><i>REST API on all paid plans, signed webhooks from Pro, and an MCP server with OAuth and 7 read-only tools for AI assistants.</i></sub>
+<sub><i>REST API on paid plans (not during the trial), signed webhooks from Pro, and an MCP server with OAuth and 7 read-only tools, from Pro (shops) or Réseau (brands).</i></sub>
 
 ## Données et sécurité · <sub>Data & security</sub>
 
@@ -94,7 +94,7 @@ Publié dans l'annuaire des connecteurs Claude et le registre MCP officiel (`com
 - Connexions chiffrées ; rivalyse.com figure dans la liste HSTS preload des navigateurs.
 - Aucune donnée vendue ni cédée. Les sous-traitants sont listés dans le [DPA](https://rivalyse.com/dpa/).
 
-<sub><i>Hosted by OVH in Roubaix, France. HSTS preloaded. No data sold; subprocessors listed in the DPA.</i></sub>
+<sub><i>Hosted by OVH in Roubaix, France. rivalyse.com is HSTS preloaded. No data sold or transferred; subprocessors listed in the DPA.</i></sub>
 
 ---
 
