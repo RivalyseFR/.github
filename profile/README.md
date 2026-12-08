@@ -1,10 +1,10 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg">
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/banner-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-dark.svg" alt="Rivalyse : veille tarifaire automatisée pour e-commerçants et marques" width="100%">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RivalyseFR/.github/main/profile/assets/banner-mobile-dark.svg">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RivalyseFR/.github/main/profile/assets/banner-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RivalyseFR/.github/main/profile/assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RivalyseFR/.github/main/profile/assets/banner-light.svg">
+    <img src="https://raw.githubusercontent.com/RivalyseFR/.github/main/profile/assets/banner-dark.svg" alt="Rivalyse : veille tarifaire automatisée pour e-commerçants et marques" width="100%">
   </picture>
 </p>
 
@@ -20,14 +20,14 @@ Rivalyse relève les prix de vos concurrents jusqu'à 4 fois par jour et vous pr
 
 <p align="center">
   <a href="https://rivalyse.com/demo/boutique"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/demo-boutique-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/demo-boutique-light.svg">
-    <img src="assets/demo-boutique-dark.svg" alt="Boutiques e-commerce : suivez les prix de vos concurrents. Voir la démo boutique, sans inscription." width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RivalyseFR/.github/main/profile/assets/demo-boutique-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RivalyseFR/.github/main/profile/assets/demo-boutique-light.svg">
+    <img src="https://raw.githubusercontent.com/RivalyseFR/.github/main/profile/assets/demo-boutique-dark.svg" alt="Boutiques e-commerce : suivez les prix de vos concurrents. Voir la démo boutique, sans inscription." width="49%">
   </picture></a>
   <a href="https://rivalyse.com/demo/marque"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/demo-marque-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/demo-marque-light.svg">
-    <img src="assets/demo-marque-dark.svg" alt="Marques : suivez les prix de vos revendeurs. Voir la démo marque, sans inscription." width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RivalyseFR/.github/main/profile/assets/demo-marque-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RivalyseFR/.github/main/profile/assets/demo-marque-light.svg">
+    <img src="https://raw.githubusercontent.com/RivalyseFR/.github/main/profile/assets/demo-marque-dark.svg" alt="Marques : suivez les prix de vos revendeurs. Voir la démo marque, sans inscription." width="49%">
   </picture></a>
 </p>
 
@@ -61,11 +61,11 @@ Rivalyse relève les prix de vos concurrents jusqu'à 4 fois par jour et vous pr
 
 <p align="center">
   <a href="https://rivalyse.com/integrations/"><picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/integrations-mobile-dark.svg">
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/integrations-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/integrations-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/integrations-light.svg">
-    <img src="assets/integrations-dark.svg" alt="Intégrations : PrestaShop, WooCommerce, Shopify, Slack, Microsoft Teams, Discord, Google Sheets, Power BI, Sage, EBP, Cegid, Zapier, Make, n8n, IFTTT, Power Automate, et le serveur MCP pour Claude, ChatGPT et Cursor." width="100%">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RivalyseFR/.github/main/profile/assets/integrations-mobile-dark.svg">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RivalyseFR/.github/main/profile/assets/integrations-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RivalyseFR/.github/main/profile/assets/integrations-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RivalyseFR/.github/main/profile/assets/integrations-light.svg">
+    <img src="https://raw.githubusercontent.com/RivalyseFR/.github/main/profile/assets/integrations-dark.svg" alt="Intégrations : PrestaShop, WooCommerce, Shopify, Slack, Microsoft Teams, Discord, Google Sheets, Power BI, Sage, EBP, Cegid, Zapier, Make, n8n, IFTTT, Power Automate, et le serveur MCP pour Claude, ChatGPT et Cursor." width="100%">
   </picture></a>
 </p>
 
